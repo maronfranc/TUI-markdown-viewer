@@ -1,0 +1,14 @@
+{
+  "name": "dark amber",
+  "primary": "e5a55a",
+  "muted_text": "787f92",
+  "warning": "df8e1d",
+  "danger": "e66464",
+  "destructive": "a84c4c",
+  "success": "a3be8c",
+  "surface": "222222",
+  "border": "3c4252",
+  "focus_border": "e5a55a",
+  "background": "0f0f14",
+  "text": "dcdcdc"
+}
